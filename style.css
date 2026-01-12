@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+body {
+    font-family: "Geist";
+}
+
+p {
+    font-weight: 500;
+}
+
+.fw-medium {
+    font-weight: 500;
+}
+
+.fw-semibold {
+    font-weight: 600;
+}
+
+.fw-bold {
+    font-weight: 700;
+}
+
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    width: 671px;
+}
+
+.height-1000 {
+    height: 1000px;
+}
+
+.background-color {
+    background-color: lab(97.68% -.0000298023 .0000119209);
+    color: black;
+}
+
+.border-right {
+    border-right: 1px solid rgba(0, 0, 0, 0.219);
+}
+
+.border-left {
+    border-left: 1px solid rgba(0, 0, 0, 0.219);
+}
+
+header {
+    padding: 5px 20px;
+    display: flex;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-column {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.center {
+    justify-content: center;
+}
+
+/* spacing */
+.space-1 {
+    gap: 5px;
+}
+
+.space-2 {
+    gap: 6px;
+}
+
+.space-5 {
+    gap: 20px;
+}
+
+.space-3 {
+    gap: 8px;
+}
+
+.space-4 {
+    gap: 16px;
+}
+
+.space-6 {
+    gap: 22px;
+}
+
+.icon-text-wrapper {
+    display: flex;
+}
+
+/* margins */
+
+.mt-8 {
+    margin-top: 8px;
+}
+
+.mt-30 {
+    margin-top: 30px;
+}
+
+.mt-50 {
+    margin-top: 50px;
+}
+
+/* paddings */
+.p-8 {
+    padding: 8px;
+}
+
+.p-20 {
+    padding: 20px;
+}
+
+.p-24 {
+    padding: 24px;
+}
+
+.p-32 {
+    padding: 32px;
+}
+
+/* paddings right+left */
+.px-8 {
+    padding: 0 8px;
+}
+
+.px-15 {
+    padding: 0px 15px;
+}
+
+.px-20 {
+    padding: 0 20px;
+}
+
+.px-12 {
+    pad: 0 12px;
+}
+
+.px-12 {
+    padding: 0 12px;
+}
+
+.px-10 {
+    padding: 0 10px;
+}
+
+/* padding top+bottom */
+.py-16 {
+    padding: 6px 0 16px;
+}
+
+.padding-rbl-16 {
+    padding: 0 16px 16px;
+}
+
+/* font sizea */
+
+.fs-12 {
+    font-size: 12px;
+}
+
+.fs-13 {
+    font-size: 13px;
+}
+
+.fs-14 {
+    font-size: 14px;
+}
+
+.fs-15 {
+    font-size: 15px;
+}
+
+.fs-16 {
+    font-size: 16px;
+}
+
+.fs-20 {
+    font-size: 20px;
+}
+
+.fs-36 {
+    font-size: 36px;
+}
+
+button.serach-btn {
+    gap: 57px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 1px solid #00000038;
+    padding: 5px 10px;
+    gap: 6px;
+}
+
+a.btn-svg-wrap {
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+    padding: 5px 10px;
+}
+
+.main-content {
+    /* padding: 20px; */
+    margin-top: 45px;
+}
+
+.content-wrap-inner {
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.content-wrap {
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.color {
+    color: lab(48.496% 0 0);
+}
+
+.color-b {
+    color: lab(15.204% 0 -.00000596046)
+}
+
+.color-grey {
+    color: lab(48.496% 0 0);
+}
+
+/* .sidebar-title { color:lab(48.496% 0 0); padding: 20px 0 } */
+ul.sidebar-menu {
+    gap: 12px;
+}
+
+.menu-item {
+    text-decoration: none;
+    color: black;
+}
+
+.menu-link {
+    color: black;
+}
+
+.left-sidebar {
+    gap: 40px;
+    flex-direction: column;
+    width: 200px;
+    height: 70vh;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.sidebar-menu li a {
+    padding: 6px;
+    border-radius: 5px;
+}
+
+.sidebar-menu li a:hover {
+    background-color: lab(96.52% -.0000298023 .0000119209);
+}
+
+.svg-wrapper {
+    flex-wrap: wrap;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    gap: 24px;
+}
+
+.svg-icons {
+    width: 48%;
+    height: auto;
+    padding: 40px;
+    align-items: center;
+    background-color: #807c7c10;
+    border-radius: 14px;
+}
+
+.svg-border {
+    align-items: center;
+    background-color: #807c7c10;
+    border: 2px solid rgba(243, 238, 238, 0.363);
+    border-radius: 5px;
+    gap: 6px;
+}
+
+.svg-h-w {
+    width: 50px;
+    height: 50px;
+}
+
+.svg-h-w-28 {
+    height: 20px;
+    width: 28px;
+}
+
+.right-sidebar {
+    flex-direction: column;
+    gap: 20px;
+    width: 240px;
+}
+
+.border {
+    border-left: 1px solid #807c7ca8;
+    padding-left: 5px;
+}
+
+.border-radius-10 {
+    border-radius: 10px;
+}
+
+.border-radius-5 {
+    border-radius: 5px;
+}
+
+.button {
+    border-radius: 8px;
+    background-color: #171717;
+    color: lab(98.26% 0 0);
+    padding: 0 12px;
+    height: 32px;
+    width: 103px;
+}
